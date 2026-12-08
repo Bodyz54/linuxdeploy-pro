@@ -452,7 +452,9 @@ public class EnvUtils {
             params.add("sh " + dir + "/native-start.sh '" + root + "' '" + PrefStore.getUserName(c)
                     + "' '" + PrefStore.getGpuVendor(c) + "' '" + PrefStore.getNativeDesktop(c)
                     + "' '" + PrefStore.getNativeFlag(c, "native_gamepad", true)
-                    + "' '" + PrefStore.getNativeFlag(c, "native_game_mode", false) + "'");
+                    + "' '" + PrefStore.getNativeFlag(c, "native_game_mode", false)
+                    + "' '" + PrefStore.getKernelProfile(c)
+                    + "' '" + PrefStore.getNativeFlag(c, "native_compat", true) + "'");
         } else {
             params.add("sh " + dir + "/native-stop.sh '" + root + "'");
         }

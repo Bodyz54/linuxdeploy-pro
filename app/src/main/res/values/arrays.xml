@@ -278,6 +278,18 @@
         <item>Cinnamon</item>
         <item>GNOME (experimental)</item>
     </string-array>
+    <string-array name="kernel_profile_values" translatable="false">
+        <item>real</item>
+        <item>6.8</item>
+        <item>6.1</item>
+        <item>5.15</item>
+    </string-array>
+    <string-array name="kernel_profile_entries" translatable="false">
+        <item>Real kernel (no change)</item>
+        <item>Simulated Linux 6.8</item>
+        <item>Simulated Linux 6.1</item>
+        <item>Simulated Linux 5.15</item>
+    </string-array>
     <string-array name="gpu_values" translatable="false">
         <item>auto</item>
         <item>mali</item>

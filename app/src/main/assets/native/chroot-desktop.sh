@@ -37,6 +37,7 @@ export XDG_RUNTIME_DIR=/tmp/runtime-$(id -u); mkdir -p "$XDG_RUNTIME_DIR"; chmod
 DE=$(cat /etc/ld-desktop 2>/dev/null || echo mate)
 export XDG_CURRENT_DESKTOP=$DE
 [ -f /etc/profile.d/gpu.sh ] && . /etc/profile.d/gpu.sh
+[ -f /etc/profile.d/kernel.sh ] && . /etc/profile.d/kernel.sh
 case "$DE" in
   mate) S=mate-session ;; xfce) S=startxfce4 ;; lxqt) S=startlxqt ;; lxde) S=startlxde ;;
   kde) S=startplasma-x11; export KWIN_COMPOSE=O2ES ;; cinnamon) S=cinnamon-session ;; gnome) S=gnome-session ;;

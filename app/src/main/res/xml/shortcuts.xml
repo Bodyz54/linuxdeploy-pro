@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="ld_start"
+        android:enabled="true"
+        android:icon="@drawable/ic_play_arrow_24dp"
+        android:shortcutShortLabel="@string/shortcut_start"
+        android:shortcutLongLabel="@string/shortcut_start">
+        <intent
+            android:action="ru.meefik.linuxdeploy.SHORTCUT_START"
+            android:targetPackage="ru.meefik.linuxdeploy"
+            android:targetClass="ru.meefik.linuxdeploy.activity.ShortcutActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="ld_stop"
+        android:enabled="true"
+        android:icon="@drawable/ic_stop_24dp"
+        android:shortcutShortLabel="@string/shortcut_stop"
+        android:shortcutLongLabel="@string/shortcut_stop">
+        <intent
+            android:action="ru.meefik.linuxdeploy.SHORTCUT_STOP"
+            android:targetPackage="ru.meefik.linuxdeploy"
+            android:targetClass="ru.meefik.linuxdeploy.activity.ShortcutActivity" />
+    </shortcut>
+</shortcuts>

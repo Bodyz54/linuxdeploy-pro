@@ -34,7 +34,29 @@
 
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
+            <meta-data
+                android:name="android.app.shortcuts"
+                android:resource="@xml/shortcuts" />
         </activity-alias>
+        <activity
+            android:name=".activity.ShortcutActivity"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:theme="@android:style/Theme.NoDisplay" />
+        <activity
+            android:name=".activity.GamesActivity"
+            android:label="Games"
+            android:parentActivityName=".activity.MainActivity" />
+        <receiver
+            android:name=".receiver.ScheduleReceiver"
+            android:enabled="true"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="ru.meefik.linuxdeploy.SCHEDULE_START" />
+                <action android:name="ru.meefik.linuxdeploy.SCHEDULE_STOP" />
+            </intent-filter>
+        </receiver>
 
         <activity
             android:name=".activity.SettingsActivity"

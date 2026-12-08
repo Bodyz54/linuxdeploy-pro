@@ -555,6 +555,11 @@ public class PrefStore {
         return "true".equals(v) ? "1" : "0";
     }
 
+    public static String getKernelProfile(Context c) {
+        String v = PROPERTIES.get(c, "kernel_profile");
+        return (v == null || v.isEmpty()) ? "real" : v;
+    }
+
     public static String getNativeDesktop(Context c) {
         String v = PROPERTIES.get(c, "native_desktop");
         return (v == null || v.isEmpty()) ? "mate" : v;

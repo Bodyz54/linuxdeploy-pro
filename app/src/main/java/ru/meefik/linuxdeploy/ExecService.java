@@ -28,6 +28,15 @@ public class ExecService extends JobIntentService {
                     PrefStore.showNotification(getBaseContext(), null);
                     EnvUtils.nativeDesktop(getApplicationContext(), cmd);
                     break;
+                case "native-up":
+                    PrefStore.showNotification(getBaseContext(), null);
+                    EnvUtils.cli(getApplicationContext(), "start", "-m");
+                    EnvUtils.nativeDesktop(getApplicationContext(), "native-start");
+                    break;
+                case "native-down":
+                    EnvUtils.nativeDesktop(getApplicationContext(), "native-stop");
+                    EnvUtils.cli(getApplicationContext(), "stop", "-u");
+                    break;
                 case "httpd":
                     EnvUtils.httpd(getBaseContext(), args);
                     break;

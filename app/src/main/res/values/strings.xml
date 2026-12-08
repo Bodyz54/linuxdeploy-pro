@@ -8,6 +8,8 @@
     <string name="nav_profiles">Profiles</string>
     <string name="nav_repository">Repository</string>
     <string name="nav_terminal">Terminal</string>
+    <string name="shortcut_start">Start desktop</string>
+    <string name="shortcut_stop">Stop desktop</string>
     <string name="nav_shell">Container shell</string>
     <string name="nav_settings">Settings</string>
     <string name="nav_about">About</string>
@@ -324,6 +326,9 @@
     <string name="title_native_x11_preference">Native Termux:X11</string>
     <string name="summary_native_x11_preference">Start/stop Termux:X11, PulseAudio, D-Bus and the desktop with the Start/Stop buttons</string>
     <string name="title_gpu_vendor_preference">GPU</string>
+    <string name="title_native_compat_preference">Fix black windows (compatibility mode)</string>
+    <string name="summary_native_compat_preference">Software GTK4/Qt rendering and compositor off; fixes black windows and glitches</string>
+    <string name="title_kernel_profile_preference">Kernel version (simulated)</string>
     <string name="title_native_desktop_preference">Desktop environment</string>
     <string name="title_native_gamepad_preference">Gamepad support</string>
     <string name="summary_native_gamepad_preference">Gamepad as mouse/keyboard, game launcher, live USB and /dev/input access</string>

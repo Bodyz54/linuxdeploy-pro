@@ -750,3 +750,6 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - Read-only kernel capability report (never modifies the kernel).
 - Debian suites: trixie (default), forky, sid added. Ubuntu suites: mantic, noble (default), oracular, plucky, questing, resolute added. Fedora 40-43 added.
 - tools/proot-to-chroot.sh: convert any proot-distro rootfs (Manjaro, Arch, Fedora, Alpine, openSUSE, Void...) to a chroot-ready rootfs.tar.gz.
+- Container shell: toolbar with Doctor (full health report), Battery, Backup (container to /sdcard/Download, container must be stopped), Update, Clean, Fix DNS, Info, Clear.
+- Gaming: Wine+Box64 installer (Box64 dynarec, WoW64 Wine, winetricks, DXVK, wine-game launcher); GNOME apps installer; "Fix black windows" compatibility mode; GPU test and kernel GPU-node report in Doctor.
+- Scheduled daily Start/Stop (alarm + boot re-arm), home-screen shortcuts (static + pin), game library with per-game Box64/DXVK settings, emulator pack (RetroArch/PPSSPP/Dolphin), browser profiles (Chromium/Firefox), TROUBLESHOOTING.md.

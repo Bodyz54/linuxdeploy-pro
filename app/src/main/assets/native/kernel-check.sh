@@ -6,3 +6,6 @@ for k in CONFIG_SYSVIPC CONFIG_POSIX_MQUEUE CONFIG_DEVTMPFS CONFIG_UNIX CONFIG_D
   if zcat /proc/config.gz 2>/dev/null | grep -q "^$k=[ym]"; then echo "ok       $k"
   else echo "missing  $k  (feature may be limited; nothing was changed)"; fi
 done
+
+if [ -w /dev/kvm ]; then echo "ok       /dev/kvm usable (Windows VM can use hardware virtualization)"
+else echo "note     /dev/kvm not usable: a Windows VM would run in slow software emulation (TCG)"; fi

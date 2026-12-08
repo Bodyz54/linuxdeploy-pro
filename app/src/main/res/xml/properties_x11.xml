@@ -51,6 +51,19 @@
             android:key="native_desktop"
             android:summary="%s"
             android:title="@string/title_native_desktop_preference" />
+        <CheckBoxPreference
+            android:defaultValue="@string/native_compat"
+            android:key="native_compat"
+            android:summary="@string/summary_native_compat_preference"
+            android:title="@string/title_native_compat_preference" />
+        <ListPreference
+            android:defaultValue="@string/kernel_profile"
+            android:dialogTitle="@string/title_kernel_profile_preference"
+            android:entries="@array/kernel_profile_entries"
+            android:entryValues="@array/kernel_profile_values"
+            android:key="kernel_profile"
+            android:summary="%s"
+            android:title="@string/title_kernel_profile_preference" />
         <ListPreference
             android:defaultValue="@string/gpu_vendor"
             android:dialogTitle="@string/dialog_title_gpu_vendor_preference"
